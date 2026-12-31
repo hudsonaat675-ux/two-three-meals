@@ -1,0 +1,11 @@
+# Allow only the repository documentation, configuration and R source files.
+# Local inputs, summaries, logs and workspace files remain untracked.
+*
+!/.gitignore
+!/README.md
+!/config.R
+!/run_all.R
+!/R/
+!/R/*.R
+!/R/muscle/
+!/R/muscle/*.R
